@@ -1,0 +1,38 @@
+PING google.com (142.250.179.110) 56(84) bytes of data.
+64 bytes from 142.250.179.110: icmp_seq=1 ttl=108 time=179 ms
+64 bytes from 142.250.179.110: icmp_seq=2 ttl=108 time=201 ms
+64 bytes from 142.250.179.110: icmp_seq=3 ttl=108 time=140 ms
+64 bytes from 142.250.179.110: icmp_seq=4 ttl=108 time=164 ms
+
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 2999ms
+rtt min/avg/max/mdev = 139.855/170.809/200.842/22.223 ms
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet 10.255.255.254/32 brd 10.255.255.254 scope global lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host 
+       valid_lft forever preferred_lft forever
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+    link/ether 00:15:5d:e2:4c:f1 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.187.79/20 brd 192.168.191.255 scope global eth0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::215:5dff:fee2:4cf1/64 scope link 
+       valid_lft forever preferred_lft forever
+HTTP/1.1 200 OK
+Content-Type: text/html
+ETag: "bc2473a18e003bdb249eba5ce893033f:1760028122.592274"
+Last-Modified: Thu, 09 Oct 2025 16:42:02 GMT
+Cache-Control: max-age=86000
+Date: Sat, 22 Nov 2025 13:11:47 GMT
+Connection: keep-alive
+
+Server:		10.255.255.254
+Address:	10.255.255.254#53
+
+Non-authoritative answer:
+Name:	openai.com
+Address: 172.64.154.211
+

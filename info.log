@@ -1,0 +1,27 @@
+----------------------------------------
+ Welcome, maxwell!
+ Today is: Tuesday, November 18, 2025 01:20:36
+----------------------------------------
+System Uptime:
+ 01:20:36 up  1:20,  1 user,  load average: 0.00, 0.00, 0.00
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         239G  113G  127G  48% /usr/lib/wsl/drivers
+/dev/sdd       1007G  2.0G  954G   1% /
+none            1.9G   76K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G  488K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\             239G  113G  127G  48% /mnt/c
+tmpfs           387M   20K  387M   1% /run/user/1000
+
+Number of users currently logged in:
+1
+----------------------------------------
